@@ -1,5 +1,9 @@
 <div class="mt-4">
-    <h3>My course</h3>
+    <div>
+        <h3>My course</h3>
+        <a href="/me/trash/courses">Thùng rác here</a>
+    </div>
+    
     <table class="table mt-4">
         <thead>
             <tr>
@@ -24,6 +28,16 @@
                         data-target="#delete-Model">Delete</a>
                 </td>
             </tr>
+
+            {{!-- nếu vòng lặp ko có dữ liệu --}}
+            {{else}}
+            <tr>
+                <td colspan="5" class="text-center">
+                    <h3>Chưa có khóa học gì cả!</h3>
+                    <a href="/courses/create">Đăng khóa học ở đây</a>
+                </td>
+            </tr>
+
             {{/each}}
 
         </tbody>
